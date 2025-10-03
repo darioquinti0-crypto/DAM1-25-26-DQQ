@@ -11,6 +11,7 @@ public static void main(String[] args) throws Exception {
 Scanner sc = new Scanner(System.in);
 System.out.print("Introduce el radio de un numero para calcular el perimetro y el area: ");
 double radio = sc.nextDouble();
+sc.close();
 
 double perimetro = radio * 2 * 3.14;
 System.out.println("El perímetro del circulo es " + perimetro);

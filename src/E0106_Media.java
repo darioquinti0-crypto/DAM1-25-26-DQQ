@@ -11,6 +11,7 @@ public static void main(String[] args) throws Exception {
 Scanner sc = new Scanner(System.in);
 System.out.print("Introduce el primer numero para calcular la media ");
 double n1 = sc.nextDouble();
+sc.close();
 
 System.out.print("Introduce el segundo ");
 double n2 = sc.nextDouble();

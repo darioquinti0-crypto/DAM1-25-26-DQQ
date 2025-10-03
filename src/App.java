@@ -21,11 +21,13 @@ mayorDeEdad = edad >= MAYORIA_DE_EDAD;
 
 System.out.println(edad);
 String nombre = null;
-
+System.out.println(nombre);
 double importe = 123.56;
+System.out.println(importe);
 
 
 char letra = 'A';
+System.out.println(letra);
 
 
 System.out.print("tengo " + edad + " años ");
