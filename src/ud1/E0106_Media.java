@@ -1,3 +1,4 @@
+package ud1;
 import java.util.Scanner;
 
 public class E0106_Media {
